@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Zaynab Stoutou | Data & IA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+<!-- ================= MENU CREATIVE ================= -->
+<nav class="navbar">
+  <div class="nav-logo">SZ</div>
+  <ul class="nav-links">
+    <li><a href="#hero">Accueil</a></li>
+    <li><a href="#about">À propos</a></li>
+    <li><a href="#education">Éducation</a></li>
+    <li><a href="#skills">Compétences</a></li>
+    <li><a href="#experience">Expériences</a></li>
+    <li><a href="#projects">Projets</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <canvas id="bg"></canvas>
+
+  <div class="hero-content">
+    <h1 class="title">
+      <span>STOUTOU</span>
+      <span>Zaynab</span>
+    </h1>
+
+    <p class="subtitle">
+      Etudiante au Bachelors en Ingénierie Informatique <br>
+      en IA et science des données
+    </p>
+  </div>
+
+  <!-- PHOTO PROFIL -->
+  <div class="profile-wrapper">
+    <div class="profile-glow"></div>
+    <img src="images/profile.jpg" alt="Zaynab Stoutou" class="profile-photo">
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <h2>À propos</h2>
+  <p>
+    Étudiante en Ingénierie Informatique spécialisée en
+    <strong>Intelligence Artificielle & Data Science</strong>.
+    à l’École Supérieure de Technologie d' Essaouira. Passionnée par l’analyse et la gestion de données,
+    je maîtrise les concepts clés du Big Data, du Machine Learning et des bases de données avancées et IA.
+    Je suis à la recherche d’un stage de Projet de Fin d’Études (PFE) de 3 mois.
+  </p>
+</section>
+
+<!-- EDUCATION -->
+<section class="section education-ultimate" id="education">
+  <h2 class="exp-main-title">Éducation <span>Académique</span></h2>
+
+  <div class="education-timeline">
+    <div class="edu-card">
+      <span class="edu-year">2025 – 2026</span>
+      <h3>Bachelors en Ingénierie Informatique</h3>
+      <h4>IA & Science des Données</h4>
+      <p>École Supérieure de Technologie — Essaouira</p>
+    </div>
+
+    <div class="edu-card">
+      <span class="edu-year">2023 – 2025</span>
+      <h3>DUT Ingénierie des Données</h3>
+      <p>EST Kelaa des Sraghna</p>
+    </div>
+
+    <div class="edu-card highlight">
+      <span class="edu-year">2022 – 2023</span>
+      <h3>Baccalauréat Sciences Physiques & Chimiques</h3>
+      <p>Mention : Assez Bien</p>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section glass" id="skills">
+  <h2>Compétences</h2>
+
+  <div class="skills-advanced">
+
+    <!-- PYTHON -->
+    <div class="skill-box">
+      <button class="skill-header">Python</button>
+      <div class="skill-details">
+        <ul>
+          <li>Programmation orientée objet</li>
+          <li>Manipulation et analyse des données</li>
+          <li>Scripts automatisés</li>
+          <li>Développement d’applications backend</li>
+        </ul>
+        <span>Outils : Pandas • NumPy • Matplotlib • PyQt5</span>
+      </div>
+    </div>
+
+    <!-- MACHINE LEARNING -->
+    <div class="skill-box">
+      <button class="skill-header">Machine Learning</button>
+      <div class="skill-details">
+        <ul>
+          <li>Prétraitement des données</li>
+          <li>Modèles supervisés & non supervisés</li>
+          <li>Évaluation des performances</li>
+        </ul>
+        <span>Outils : Scikit-learn • Jupyter Notebook</span>
+      </div>
+    </div>
+
+    <!-- FLASK -->
+    <div class="skill-box">
+      <button class="skill-header">Flask</button>
+      <div class="skill-details">
+        <ul>
+          <li>Développement d’API REST</li>
+          <li>Architecture MVC</li>
+          <li>Gestion des routes & formulaires</li>
+        </ul>
+        <span>Outils : Flask • Jinja2 • Bootstrap</span>
+      </div>
+    </div>
+
+    <!-- BIG DATA -->
+    <div class="skill-box">
+      <button class="skill-header">Big Data</button>
+      <div class="skill-details">
+        <ul>
+          <li>Traitement de grands volumes de données</li>
+          <li>Nettoyage et structuration</li>
+          <li>Analyse décisionnelle</li>
+        </ul>
+        <span>Outils : Hadoop • Spark (bases)</span>
+      </div>
+    </div>
+
+    <!-- BASES DE DONNÉES -->
+    <div class="skill-box">
+      <button class="skill-header">Bases de Données</button>
+      <div class="skill-details">
+        <ul>
+          <li>Conception de schémas relationnels</li>
+          <li>Requêtes complexes SQL</li>
+          <li>Gestion CRUD</li>
+        </ul>
+        <span>Outils : MySQL • SQLite • NoSQL (bases)</span>
+      </div>
+    </div>
+
+    <!-- DATA VISUALIZATION -->
+    <div class="skill-box">
+      <button class="skill-header">Data Visualization</button>
+      <div class="skill-details">
+        <ul>
+          <li>Création de graphiques analytiques</li>
+          <li>Visualisation statistique</li>
+          <li>Interprétation des résultats</li>
+        </ul>
+        <span>Outils : Matplotlib • Seaborn</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- EXPERIENCES -->
+<section class="section experience-ultimate" id="experience">
+  <h2 class="exp-main-title">Parcours <span>Professionnel</span></h2>
+
+  <div class="journey">
+    <article class="journey-card">
+      <div class="journey-content">
+        <span class="journey-date">Août 2024</span>
+        <h3>Stage d’initiation</h3>
+        <h4>Commune Urbaine de Kelaa des Sraghna</h4>
+        <p>
+          Gestion des dossiers du personnel et des stagiaires,
+          organisation des plannings et suivi des absences.
+        </p>
+      </div>
+    </article>
+
+    <article class="journey-card highlight">
+      <div class="journey-content">
+        <span class="journey-date">Avril – Juin 2025</span>
+        <h3>Stage de Projet de Fin d’Étude</h3>
+        <h4>OCP Benguerir</h4>
+        <p>
+          Analyse et visualisation des données minières,
+          développement d’une application web prédictive.
+        </p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- PROJETS -->
+<section class="section projects-ultimate" id="projects">
+  <h2 class="exp-main-title">Projets <span>Réalisés</span></h2>
+
+  <div class="projects-list">
+
+    <div class="project-card">
+      <button class="project-title">Gestion des réclamations d’assurance</button>
+      <div class="project-content">
+        <p>
+          Développement d’une application web permettant la gestion,
+          le suivi et l’analyse des réclamations d’assurance.
+        </p>
+        <span>Python • Flask • MySQL • Kodular</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <button class="project-title">Application de gestion des données minières</button>
+      <div class="project-content">
+        <p>
+          Plateforme intelligente pour l’analyse, la visualisation
+          et la prédiction des données minières.
+        </p>
+        <span>Flask • MySQL • Scikit-learn</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <button class="project-title">Gestion des stagiaires</button>
+      <div class="project-content">
+        <p>
+          Application desktop pour la gestion administrative
+          des stagiaires avec visualisation statistique.
+        </p>
+        <span>Python • MySQL • PyQt5 • Matplotlib</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <button class="project-title">Chatbot EST-K</button>
+      <div class="project-content">
+        <p>
+          Chatbot intelligent pour l’orientation et l’assistance
+          des étudiants de l’EST-K.
+        </p>
+        <span>Dialogflow • Python • HTML/CSS</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <button class="project-title">Gestion des rendez-vous médicaux</button>
+      <div class="project-content">
+        <p>
+          Application desktop permettant la planification,
+          la gestion et le suivi des rendez-vous médicaux.
+        </p>
+        <span>PyQt5 • Python</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- CONTACT -->
+<section class="section glass contact-ultimate" id="contact">
+  <h2>Contact</h2>
+
+  <p>📧 Email :
+    <a href="mailto:zaynabstoutou23@gmail.com">zaynabstoutou23@gmail.com</a>
+  </p>
+
+  <p>📞 Téléphone :
+    <a href="tel:+212618686427">06 18 68 64 27</a>
+  </p>
+
+  <p>💼 LinkedIn :
+    <a href="https://www.linkedin.com/in/stoutou-zaynab-810ba3339"
+       target="_blank" rel="noopener noreferrer">
+      linkedin.com/in/stoutou-zaynab
+    </a>
+  </p>
+
+  <p>📍 Maroc</p>
+</section>
+
+<footer>© 2025 — Stoutou Zaynab</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
